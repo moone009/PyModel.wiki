@@ -1,4 +1,4 @@
-Welcome to the PyModel wiki! This wiki will cover analytical data modeling primarily for classification task.
+This wiki will cover analytical data modeling primarily for classification task.
 
 Goals will entail:
 * [Gathering Data](https://github.com/moone009/PyModel/wiki/Gathering-Data)
